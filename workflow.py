@@ -6,7 +6,6 @@ import time
 from groq import Groq, RateLimitError
 
 import streamlit as st
-from groq import Groq
 
 
 # ==========================================
